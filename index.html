@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALT OC: Anime Story Game | Pre-Register Now</title>
+<meta name="description" content="Pre-register for ALT OC, the original anime story and roleplay game. Wake up in another story. Join the waitlist and invite friends to move up.">
+<meta property="og:title" content="ALT OC: Anime Story Game | Pre-Register Now">
+<meta property="og:description" content="Original anime worlds. Adult characters who remember you. Every choice rolls the dice.">
+<meta property="og:image" content="https://alt-oc.app/assets/altoc-title-logo.png">
+<meta property="og:url" content="https://alt-oc.app/">
+<meta name="theme-color" content="#07060f">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top"><img src="assets/altoc-title-logo.png" alt="ALT OC logo" width="341" height="182"></a>
+  <nav><a href="#stories">Stories</a><a href="#characters">Characters</a><a href="#waves">Waves</a><a class="btn small" href="#join">Pre-Register</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-art" aria-hidden="true">
+    <img src="assets/covers/moonlit-summoner.webp" alt="">
+    <img src="assets/covers/the-veilmaker.webp" alt="">
+    <img src="assets/covers/sovereign-of-cinder.webp" alt="">
+  </div>
+  <div class="hero-copy">
+    <img class="hero-logo" src="assets/altoc-title-logo.png" alt="ALT OC" width="341" height="182">
+    <p class="eyebrow">Pre-registration is open</p>
+    <h1>Wake up in <span>another story.</span></h1>
+    <p class="sub">Original anime worlds. Adult characters who remember you. Every choice rolls the dice.</p>
+
+    <div class="join-card" id="join">
+      <form id="waitlist-form" novalidate>
+        <label class="sr" for="email">Email</label>
+        <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Enter your email" required>
+        <fieldset class="platforms">
+          <legend class="sr">Platform</legend>
+          <label><input type="radio" name="platform" value="android" checked> Android</label>
+          <label><input type="radio" name="platform" value="ios"> iOS</label>
+          <label><input type="radio" name="platform" value="pc"> PC</label>
+        </fieldset>
+        <button class="btn" type="submit" id="join-btn">Join the Waitlist</button>
+        <p class="msg" id="form-msg" role="status" aria-live="polite"></p>
+      </form>
+      <div class="result" id="result" hidden>
+        <p class="result-kicker" id="result-kicker">You're on the list!</p>
+        <div class="result-grid">
+          <div><span class="k">Your spot</span><strong id="r-position">#1</strong></div>
+          <div><span class="k">Your wave</span><strong id="r-wave">Wave 1: Founders</strong></div>
+          <div><span class="k">Referrals</span><strong id="r-refs">0</strong></div>
+        </div>
+        <p class="ref-note">Invite friends: each friend who joins with your link moves you up <b>5 spots</b>.</p>
+        <div class="ref-row">
+          <input id="ref-link" type="text" readonly aria-label="Your referral link">
+          <button class="btn small" type="button" id="copy-btn">Copy</button>
+        </div>
+      </div>
+      <p class="stats" id="stats">Loading waitlist status…</p>
+    </div>
+  </div>
+</section>
+
+<section class="waves" id="waves">
+  <h2>Launch Waves</h2>
+  <p class="lead">The earlier you join, the earlier you play. Referrals move you up.</p>
+  <div class="wave-grid">
+    <article class="wave w1"><span class="badge">First 250</span><h3>Wave 1: Founders</h3><p>The first 250 players on the waitlist get in first.</p><p class="remain" id="w1-remain"></p></article>
+    <article class="wave w2"><span class="badge">Next 1,000</span><h3>Wave 2: Early Access</h3><p>Spots 251 to 1,250 get early access.</p><p class="remain" id="w2-remain"></p></article>
+    <article class="wave w3"><span class="badge">Everyone after</span><h3>Wave 3: Open Beta</h3><p>Everyone after spot 1,250 joins the open beta.</p></article>
+  </div>
+</section>
+
+<section class="stories" id="stories">
+  <h2>Original Stories</h2>
+  <p class="lead">Every world, character and cover is original.</p>
+  <div class="cover-grid">
+    <figure><img src="assets/covers/the-veilmaker.webp" alt="The Veilmaker cover" loading="lazy"><figcaption><b>The Veilmaker</b><span>A letter with your name on it</span></figcaption></figure>
+    <figure><img src="assets/covers/moonlit-summoner.webp" alt="The Moonlit Summoner cover" loading="lazy"><figcaption><b>The Moonlit Summoner</b><span>They sealed the gate. You came back.</span></figcaption></figure>
+    <figure><img src="assets/covers/the-sealed-ledger.webp" alt="The Sealed Ledger cover" loading="lazy"><figcaption><b>The Sealed Ledger</b><span>Every debt is written. Yours just came due.</span></figcaption></figure>
+    <figure><img src="assets/covers/sovereign-of-cinder.webp" alt="Sovereign of Cinder cover" loading="lazy"><figcaption><b>Sovereign of Cinder</b><span>She won the war. Then she asked for you.</span></figcaption></figure>
+    <figure><img src="assets/covers/velvet-hunger.webp" alt="Velvet Hunger cover" loading="lazy"><figcaption><b>Velvet Hunger</b><span>Half of you is starving. The other half is falling in love.</span></figcaption></figure>
+    <figure><img src="assets/covers/salt-and-stars.webp" alt="Salt &amp; Stars cover" loading="lazy"><figcaption><b>Salt &amp; Stars</b><span>Gold buys kings. The stars buy something rarer.</span></figcaption></figure>
+    <figure><img src="assets/covers/masks-of-aurivelle.webp" alt="Masks of Aurivelle cover" loading="lazy"><figcaption><b>Masks of Aurivelle</b><span>Masks, ledgers, slow burn</span></figcaption></figure>
+    <figure><img src="assets/covers/guest-of-the-hill.webp" alt="Guest of the Hill cover" loading="lazy"><figcaption><b>Guest of the Hill</b><span>Every year the hill takes one guest. This year, it's you.</span></figcaption></figure>
+    <figure><img src="assets/covers/the-black-grimoire.webp" alt="The Black Grimoire cover" loading="lazy"><figcaption><b>The Black Grimoire</b><span>Every spell costs a memory. She wants all of yours.</span></figcaption></figure>
+    <figure><img src="assets/covers/paragon-hall.webp" alt="Paragon Hall cover" loading="lazy"><figcaption><b>Paragon Hall</b><span>Earn the license. Survive the city.</span></figcaption></figure>
+    <figure><img src="assets/covers/wildblood-compact.webp" alt="The Wildblood Compact cover" loading="lazy"><figcaption><b>The Wildblood Compact</b><span>One signature binds a hybrid to you.</span></figcaption></figure>
+    <figure><img src="assets/covers/stranger-of-the-second-sun.webp" alt="Stranger of the Second Sun cover" loading="lazy"><figcaption><b>Stranger of the Second Sun</b><span>She called for rain. The sea sent her you.</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="characters" id="characters">
+  <h2>Meet the Cast</h2>
+  <div class="portrait-row">
+    <figure><img src="assets/portraits/nyra-vey.webp" alt="Nyra Vey" loading="lazy"><figcaption>Nyra Vey</figcaption></figure>
+    <figure><img src="assets/portraits/lucan-morrow.webp" alt="Lucan Morrow" loading="lazy"><figcaption>Lucan Morrow</figcaption></figure>
+    <figure><img src="assets/portraits/azura.webp" alt="Azura" loading="lazy"><figcaption>Azura</figcaption></figure>
+    <figure><img src="assets/portraits/kasimir.webp" alt="Kasimir" loading="lazy"><figcaption>Kasimir</figcaption></figure>
+    <figure><img src="assets/portraits/yume-sakai.webp" alt="Yume Sakai" loading="lazy"><figcaption>Yume Sakai</figcaption></figure>
+    <figure><img src="assets/portraits/veilmaker.webp" alt="The Veilmaker" loading="lazy"><figcaption>The Veilmaker</figcaption></figure>
+    <figure><img src="assets/portraits/kadi-cisse.webp" alt="Kadi Cissé" loading="lazy"><figcaption>Kadi Cissé</figcaption></figure>
+    <figure><img src="assets/portraits/elira-voss.webp" alt="Elira Voss" loading="lazy"><figcaption>Elira Voss</figcaption></figure>
+    <figure><img src="assets/portraits/rafa-montes.webp" alt="Rafa Montes" loading="lazy"><figcaption>Rafa Montes</figcaption></figure>
+    <figure><img src="assets/portraits/zane-adeyemi.webp" alt="Zane Adeyemi" loading="lazy"><figcaption>Zane Adeyemi</figcaption></figure>
+    <figure><img src="assets/portraits/mireya-solis.webp" alt="Mireya Solís" loading="lazy"><figcaption>Mireya Solís</figcaption></figure>
+    <figure><img src="assets/portraits/brisa-dorne.webp" alt="Brisa Dorne" loading="lazy"><figcaption>Brisa Dorne</figcaption></figure>
+  </div>
+</section>
+
+<section class="inside">
+  <div class="phone"><img src="assets/chat-screenshot.webp" alt="ALT OC in-app story chat screenshot" loading="lazy"></div>
+  <div class="inside-copy">
+    <h2>Play it your way</h2>
+    <ul>
+      <li><b>Choice-driven openings.</b> Pick your path, then the story opens up.</li>
+      <li><b>Free typing.</b> Type whatever you do next and the story follows.</li>
+      <li><b>Dice Mode.</b> Every choice can roll the dice.</li>
+      <li><b>Characters who remember you.</b> Build bonds across chapters.</li>
+    </ul>
+    <a class="btn" href="#join">Pre-Register Free</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="assets/altoc-title-logo.png" alt="ALT OC" width="341" height="182">
+  <p>ALT OC: Anime Story Game · Adult characters only · Android first, iOS and PC to follow</p>
+  <p class="footer-links"><a href="privacy.html">Privacy Policy</a> · <a href="delete-account.html">Delete Account</a> · <a href="mailto:Amorivyn@gmail.com">Contact</a></p>
+  <p class="fine">© 2026 ALT OC</p>
+</footer>
+<script src="waitlist.js"></script>
+</body>
+</html>
