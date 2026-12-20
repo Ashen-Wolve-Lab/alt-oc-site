@@ -94,6 +94,15 @@ footer img{height:48px;width:auto;margin:0 auto 10px}
   .hero-art{display:none}
 }
 
+/* Animated story showcase */
+.showcase{max-width:1200px;margin:0 auto}
+.showcase-card{margin:0 auto;width:100%;max-width:420px;border-radius:16px;overflow:hidden;background:var(--panel);border:1px solid var(--line);box-shadow:0 0 50px rgba(242,196,107,.18)}
+.showcase-frame{width:100%;aspect-ratio:3/4;background:#05040b}
+.showcase-frame video{display:block;width:100%;height:100%;object-fit:contain;object-position:center top;background:#05040b}
+.showcase-card figcaption{padding:12px 14px 14px;text-align:center}
+.showcase-card figcaption b{display:block;font-family:Orbitron,Inter,sans-serif;font-size:17px;color:var(--gold)}
+.showcase-card figcaption span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+
 /* Legal pages */
 .legal{max-width:860px;margin:0 auto;padding:36px 20px 56px}
 .legal-card{padding:28px clamp(18px,4vw,40px);border-radius:18px;background:var(--panel);border:1px solid var(--line)}
